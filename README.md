@@ -42,7 +42,7 @@ UNLHUB is a Windows desktop app for investors and traders in Sri Lanka and aroun
 
 Start in Colombo, then switch to New York, Mumbai or Tokyo in two clicks. Gold prices, economic events and dividends have their own country menus too.
 
-<a href="landing%20page/images/markets.webp"><img src="landing%20page/images/markets.webp" width="100%" alt="UNLHUB stock screener menu listing 37 markets by region, including Sri Lanka, US, UK, India, Japan and Australia"></a>
+<a href="landing%20page/images/markets.webp"><img src="images/markets.webp" width="100%" alt="UNLHUB stock screener menu listing 37 markets by region, including Sri Lanka, US, UK, India, Japan and Australia"></a>
 
 <details>
 <summary><b>See all 37 markets</b></summary>
