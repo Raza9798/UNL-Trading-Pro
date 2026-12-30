@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en" class="scroll-pt-20 bg-ink motion-safe:scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UNLHUB for Windows: news, charts and markets in one app</title>
+  <meta name="description" content="Download UNLHUB for Windows. Financial news, live charts, a crypto order book, stock screeners, gold rates, economic events and dividends in one desktop app.">
+  <meta name="theme-color" content="#111514">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="UNLHUB for Windows">
+  <meta property="og:description" content="Financial news, live charts and market data in one desktop app.">
+  <meta property="og:image" content="https://raza9798.github.io/UNL-Trading-Pro/images/chart.webp">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="overflow-x-clip bg-ink font-sans text-lg/[1.55] text-paper antialiased">
+  <a class="fixed -top-20 left-4 z-50 bg-lime px-4 py-2.5 text-ink focus:top-4" href="#main">Skip to content</a>
+
+  <header class="fixed inset-x-0 top-0 z-20 flex items-center gap-8 bg-ink/88 px-gutter py-3 backdrop-blur-md">
+    <a class="flex items-center gap-2.5 font-[750] font-stretch-[115%]" href="#top" aria-label="UNLHUB home"><img src="images/favicon.svg" alt="" width="34" height="34"><span>UNLHUB</span></a>
+    <nav aria-label="Main" class="ml-auto hidden gap-7 text-base text-muted md:flex [&>a]:transition-colors [&>a]:hover:text-paper">
+      <a href="#features">Features</a>
+      <a href="#desktop">On your desktop</a>
+      <a href="#download">Install</a>
+      <a href="changelog.html">Changelog</a>
+    </nav>
+    <a class="relative isolate inline-flex items-center justify-center overflow-hidden whitespace-nowrap bg-lime font-bold text-ink transition-[translate,box-shadow,visibility] duration-350 ease-snap active:scale-[.97] before:absolute before:inset-0 before:-z-10 before:origin-left before:scale-x-(--p,0) before:bg-white after:absolute after:inset-0 after:-z-10 after:-translate-x-[110%] after:bg-linear-105 after:from-transparent after:from-35% after:via-white/75 after:to-transparent after:to-65% motion-safe:hover:after:translate-x-[110%] motion-safe:hover:after:transition-[translate] motion-safe:hover:after:duration-800 rounded-xl px-4.5 py-2 text-base max-md:ml-auto" data-download href="https://github.com/Raza9798/UNL-Trading-Pro/releases/latest/download/UNLHUB-Setup.exe" download>Download</a>
+    <i id="progress" class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 bg-lime" aria-hidden="true"></i>
+  </header>
+
+  <main id="main">
+    <section class="hero relative px-gutter pt-[clamp(120px,17vh,190px)] pb-22" id="top">
+      <canvas id="market" class="absolute inset-x-0 top-0 h-[min(860px,100vh)] w-full mask-b-from-60%" aria-hidden="true"></canvas>
+      <div class="relative">
+        <h1 class="font-[750] font-stretch-[115%] tracking-[-.035em] leading-none text-balance text-[clamp(42px,7.6vw,122px)]"><span class="block overflow-clip pb-[.08em] [overflow-clip-margin:.12em]"><span class="block js:motion-safe:animate-rise">The market moves.</span></span> <span class="block overflow-clip pb-[.08em] [overflow-clip-margin:.12em]"><span class="block js:motion-safe:animate-rise [animation-delay:.12s]">See it in <em class="text-lime not-italic">one window.</em></span></span></h1>
+        <p class="mt-6.5 mb-9 max-w-[35em] text-[clamp(18px,1.6vw,23px)] text-[#d3dad0] js:motion-safe:animate-fade">UNLHUB puts financial news, live charts and market data for Sri Lanka and the world in a single Windows app.</p>
+        <div class="flex flex-wrap items-center gap-x-7 gap-y-5 js:motion-safe:animate-fade">
+          <a class="btn-big relative isolate inline-flex items-center justify-center overflow-hidden whitespace-nowrap bg-lime font-bold text-ink transition-[translate,box-shadow,visibility] duration-350 ease-snap active:scale-[.97] before:absolute before:inset-0 before:-z-10 before:origin-left before:scale-x-(--p,0) before:bg-white after:absolute after:inset-0 after:-z-10 after:-translate-x-[110%] after:bg-linear-105 after:from-transparent after:from-35% after:via-white/75 after:to-transparent after:to-65% motion-safe:hover:after:translate-x-[110%] motion-safe:hover:after:transition-[translate] motion-safe:hover:after:duration-800 gap-3.5 rounded-2xl px-5 py-5.5 text-[21px] hover:shadow-[0_14px_50px_rgb(212_242_116/.32)] max-md:w-full md:px-8.5" data-download data-magnetic href="https://github.com/Raza9798/UNL-Trading-Pro/releases/latest/download/UNLHUB-Setup.exe" download>
+            <svg class="w-6.5 fill-none stroke-current stroke-[2.6] [stroke-linecap:round] [stroke-linejoin:round]" viewBox="0 0 24 24" aria-hidden="true"><path class="motion-safe:animate-drop" d="M12 3v12m-5-5 5 5 5-5"/><path d="M4 20h16"/></svg>
+            <span data-label>Download for Windows</span>
+          </a>
+          <p class="text-base/snug text-muted"><a class="underline underline-offset-4 hover:text-paper" href="changelog.html">Version 1.0.1</a>, 128 MB<br>Windows 10 and 11, 64-bit</p>
+        </div>
+      </div>
+
+      <div class="stage relative mt-[clamp(56px,8vh,96px)] perspective-[1600px]">
+        <div class="absolute inset-x-[8%] -top-24 h-96 rounded-full bg-lime/20 blur-[110px] motion-safe:animate-breathe" aria-hidden="true"></div>
+        <img class="side absolute top-[13%] left-0 w-[46%] rounded-2xl border border-edge max-md:hidden" data-side="-1" src="images/gold.webp" width="1500" height="900" alt="">
+        <img class="side absolute top-[13%] right-0 w-[46%] rounded-2xl border border-edge max-md:hidden" data-side="1" src="images/orderbook.webp" width="1500" height="900" alt="">
+        <figure class="relative mx-auto origin-top md:w-[78%] motion-safe:transition-transform motion-safe:duration-200 motion-safe:ease-out overflow-hidden rounded-2xl border border-edge bg-panel shadow-[0_50px_120px_rgb(0_0_0/.6)] will-change-transform" id="heroWindow">
+          <button class="shot group block w-full cursor-zoom-in overflow-hidden focus-visible:-outline-offset-4" type="button" aria-label="Enlarge chart screenshot"><img class="w-full max-md:w-[165%] max-md:max-w-none" src="images/chart.webp" width="1500" height="876" alt="UNLHUB chart workspace with a Bitcoin chart, indicators and a watchlist"></button>
+        </figure>
+        <div class="absolute right-[clamp(12px,7vw,110px)] bottom-[9%] flex items-center gap-3.5 rounded-xl bg-paper py-4 pr-5.5 pl-4 leading-tight text-ink shadow-[0_20px_60px_rgb(0_0_0/.55)] max-md:-bottom-6.5 js:motion-safe:animate-pop" aria-hidden="true">
+          <svg class="w-10.5 origin-[50%_20%] rounded-lg bg-lime fill-none stroke-current stroke-2 p-2 [stroke-linecap:round] [stroke-linejoin:round] motion-safe:animate-ring" viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7m4 11a2 2 0 0 0 4 0"/></svg>
+          <div><b class="block">Price alert</b><span class="block text-base">BTC reached your level</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="flex flex-col items-start gap-4.5 border-y border-edge py-6.5 pl-gutter md:flex-row md:items-center md:gap-10" aria-label="Stock markets covered">
+      <p class="flex max-w-[13em] flex-none items-center gap-3.5 leading-tight text-muted"><b class="text-[46px] leading-none text-lime font-stretch-[115%]">37</b> stock markets in the screener</p>
+      <div class="group w-full min-w-0 overflow-hidden mask-l-from-92% motion-reduce:overflow-x-auto"><div class="flex w-max text-[25px] font-semibold group-hover:[animation-play-state:paused] motion-safe:animate-slide [&>span]:pr-13 [&>span]:whitespace-nowrap" id="track"><span>Colombo</span><span>United States</span><span>India</span><span>Japan</span><span>United Kingdom</span><span>Germany</span><span>Australia</span><span>China</span><span>Saudi Arabia</span><span>Brazil</span><span>South Korea</span><span>France</span><span>Canada</span><span>Indonesia</span><span>South Africa</span><span>Türkiye</span></div></div>
+    </section>
+
+    <section class="features px-gutter pt-[clamp(90px,13vw,180px)] pb-15" id="features">
+      <h2 class="reveal js:motion-safe:translate-y-9 js:motion-safe:opacity-0 js:motion-safe:transition-[opacity,translate] js:motion-safe:duration-800 js:motion-safe:ease-snap js:motion-safe:[&.in]:translate-y-0 js:motion-safe:[&.in]:opacity-100 font-[750] font-stretch-[115%] tracking-[-.035em] leading-none text-balance text-[clamp(36px,5.4vw,76px)] mb-[clamp(40px,6vw,80px)]">Six more screens. No more tabs.</h2>
+
+      <article class="card sticky top-[calc(84px+var(--i,0)*12px)] mb-10 grid origin-top overflow-hidden rounded-[22px] border border-edge bg-panel shadow-[0_-20px_50px_rgb(0_0_0/.35)] md:grid-cols-[minmax(270px,1fr)_2.1fr] [@media(max-height:620px)]:static">
+        <div class="flex flex-col p-[clamp(24px,3vw,46px)] text-muted"><h3 class="mb-4.5 text-[clamp(27px,2.7vw,42px)] leading-[1.06] font-bold tracking-tight text-balance text-paper font-stretch-[108%]">News from the sources you pick</h3><p>Choose from Sri Lankan and world publishers. Read everything as one stream of headlines, or line the sources up side by side.</p></div>
+        <button class="shot group block w-full cursor-zoom-in overflow-hidden focus-visible:-outline-offset-4 border-edge max-md:border-t md:border-l" type="button" aria-label="Enlarge news screenshot"><img loading="lazy" data-zoom style="transform-origin:20% 45%" class="w-full max-md:w-[165%] max-md:max-w-none transition-transform duration-900 ease-snap motion-safe:group-hover:scale-[1.025]" src="images/news.webp" width="1500" height="900" alt="UNLHUB newsroom showing headlines from several sources"></button>
+      </article>
+
+      <article class="card sticky top-[calc(84px+var(--i,0)*12px)] mb-10 grid origin-top overflow-hidden rounded-[22px] border border-edge bg-panel shadow-[0_-20px_50px_rgb(0_0_0/.35)] md:grid-cols-[minmax(270px,1fr)_2.1fr] [@media(max-height:620px)]:static">
+        <div class="flex flex-col p-[clamp(24px,3vw,46px)] text-muted"><h3 class="mb-4.5 text-[clamp(27px,2.7vw,42px)] leading-[1.06] font-bold tracking-tight text-balance text-paper font-stretch-[108%]">See who is buying, live</h3><p>The crypto order book shows bids, asks and spread as they change, with trade flow from the last minute to the last day.</p>
+          <div class="depth mt-auto grid gap-[5px] pt-7" id="depth" aria-hidden="true"></div></div>
+        <button class="shot group block w-full cursor-zoom-in overflow-hidden focus-visible:-outline-offset-4 border-edge max-md:border-t md:border-l" type="button" aria-label="Enlarge order book screenshot"><img loading="lazy" data-zoom style="transform-origin:20% 35%" class="w-full max-md:w-[165%] max-md:max-w-none transition-transform duration-900 ease-snap motion-safe:group-hover:scale-[1.025]" src="images/orderbook.webp" width="1500" height="900" alt="Live Bitcoin order book with bids, asks and trade flow"></button>
+      </article>
+
+      <article class="card sticky top-[calc(84px+var(--i,0)*12px)] mb-10 grid origin-top overflow-hidden rounded-[22px] border border-edge bg-panel shadow-[0_-20px_50px_rgb(0_0_0/.35)] md:grid-cols-[minmax(270px,1fr)_2.1fr] [@media(max-height:620px)]:static">
+        <div class="flex flex-col p-[clamp(24px,3vw,46px)] text-muted"><h3 class="mb-4.5 text-[clamp(27px,2.7vw,42px)] leading-[1.06] font-bold tracking-tight text-balance text-paper font-stretch-[108%]">Filter thousands of stocks</h3><p>Screen by sector, market cap, signal, rating or price. Start in Colombo, then switch to New York, Mumbai or Tokyo.</p></div>
+        <button class="shot group block w-full cursor-zoom-in overflow-hidden focus-visible:-outline-offset-4 border-edge max-md:border-t md:border-l" type="button" aria-label="Enlarge stock screener screenshot"><img loading="lazy" data-zoom style="transform-origin:60% 30%" class="w-full max-md:w-[165%] max-md:max-w-none transition-transform duration-900 ease-snap motion-safe:group-hover:scale-[1.025]" src="images/stocks.webp" width="1500" height="900" alt="US stock screener with industries, prices and ratings"></button>
+      </article>
+
+      <article class="card sticky top-[calc(84px+var(--i,0)*12px)] mb-10 grid origin-top overflow-hidden rounded-[22px] border border-edge bg-panel shadow-[0_-20px_50px_rgb(0_0_0/.35)] md:grid-cols-[minmax(270px,1fr)_2.1fr] [@media(max-height:620px)]:static">
+        <div class="flex flex-col p-[clamp(24px,3vw,46px)] text-muted"><h3 class="mb-4.5 text-[clamp(27px,2.7vw,42px)] leading-[1.06] font-bold tracking-tight text-balance text-paper font-stretch-[108%]">Gold rates in rupees</h3><p>Buy and sell prices per pawn for 24K, 22K, 21K and 18K, with the last 30 days underneath. Other countries are one click away.</p></div>
+        <button class="shot group block w-full cursor-zoom-in overflow-hidden focus-visible:-outline-offset-4 border-edge max-md:border-t md:border-l" type="button" aria-label="Enlarge gold rates screenshot"><img loading="lazy" data-zoom style="transform-origin:25% 35%" class="w-full max-md:w-[165%] max-md:max-w-none transition-transform duration-900 ease-snap motion-safe:group-hover:scale-[1.025]" src="images/gold.webp" width="1500" height="900" alt="Sri Lanka gold rates for 24K, 22K, 21K and 18K"></button>
+      </article>
+
+      <article class="card sticky top-[calc(84px+var(--i,0)*12px)] mb-10 grid origin-top overflow-hidden rounded-[22px] border border-edge bg-panel shadow-[0_-20px_50px_rgb(0_0_0/.35)] md:grid-cols-[minmax(270px,1fr)_2.1fr] [@media(max-height:620px)]:static">
+        <div class="flex flex-col p-[clamp(24px,3vw,46px)] text-muted"><h3 class="mb-4.5 text-[clamp(27px,2.7vw,42px)] leading-[1.06] font-bold tracking-tight text-balance text-paper font-stretch-[108%]">Know what is due today</h3><p>Rate decisions, inflation, jobs and GDP releases, with the forecast, the previous figure and the actual result.</p></div>
+        <button class="shot group block w-full cursor-zoom-in overflow-hidden focus-visible:-outline-offset-4 border-edge max-md:border-t md:border-l" type="button" aria-label="Enlarge economic calendar screenshot"><img loading="lazy" data-zoom style="transform-origin:15% 25%" class="w-full max-md:w-[165%] max-md:max-w-none transition-transform duration-900 ease-snap motion-safe:group-hover:scale-[1.025]" src="images/calendar.webp" width="1500" height="900" alt="Economic calendar with impact, actual, forecast and previous values"></button>
+      </article>
+
+      <article class="card sticky top-[calc(84px+var(--i,0)*12px)] mb-10 grid origin-top overflow-hidden rounded-[22px] border border-edge bg-panel shadow-[0_-20px_50px_rgb(0_0_0/.35)] md:grid-cols-[minmax(270px,1fr)_2.1fr] [@media(max-height:620px)]:static">
+        <div class="flex flex-col p-[clamp(24px,3vw,46px)] text-muted"><h3 class="mb-4.5 text-[clamp(27px,2.7vw,42px)] leading-[1.06] font-bold tracking-tight text-balance text-paper font-stretch-[108%]">Never miss an ex-date</h3><p>Dividend amounts, yields, ex-dates and pay dates across global exchanges. Filter by market or minimum yield.</p></div>
+        <button class="shot group block w-full cursor-zoom-in overflow-hidden focus-visible:-outline-offset-4 border-edge max-md:border-t md:border-l" type="button" aria-label="Enlarge dividends screenshot"><img loading="lazy" data-zoom style="transform-origin:85% 30%" class="w-full max-md:w-[165%] max-md:max-w-none transition-transform duration-900 ease-snap motion-safe:group-hover:scale-[1.025]" src="images/dividends.webp" width="1500" height="900" alt="Global dividends list with yields, ex-dates and pay dates"></button>
+      </article>
+    </section>
+
+    <section class="desktop px-gutter py-[clamp(80px,11vw,160px)]" id="desktop">
+      <h2 class="reveal js:motion-safe:translate-y-9 js:motion-safe:opacity-0 js:motion-safe:transition-[opacity,translate] js:motion-safe:duration-800 js:motion-safe:ease-snap js:motion-safe:[&.in]:translate-y-0 js:motion-safe:[&.in]:opacity-100 font-[750] font-stretch-[115%] tracking-[-.035em] leading-none text-balance text-[clamp(36px,5.4vw,76px)] mb-[clamp(36px,5vw,64px)]">Why install it?</h2>
+      <ul class="grid gap-5 md:grid-cols-5">
+        <li class="reveal js:motion-safe:translate-y-9 js:motion-safe:opacity-0 js:motion-safe:transition-[opacity,translate] js:motion-safe:duration-800 js:motion-safe:ease-snap js:motion-safe:[&.in]:translate-y-0 js:motion-safe:[&.in]:opacity-100  flex flex-col overflow-hidden rounded-[22px] border border-edge bg-panel md:col-span-3">
+          <div class="relative grid h-60 place-items-center overflow-hidden" aria-hidden="true">
+            <div class="w-[84%]">
+              <div class="mb-3 ml-auto flex w-60 items-center gap-3 rounded-lg bg-paper p-3 text-ink motion-safe:animate-notify"><img class="size-9" src="images/icon.png" alt=""><div class="grid flex-1 gap-1.5"><b class="text-sm leading-none">Price alert</b><i class="h-1.5 w-full rounded bg-ink/20"></i></div></div>
+              <div class="flex items-center justify-end gap-4 rounded-lg border border-edge bg-ink px-4 py-2.5"><i class="mr-auto size-4 rounded bg-edge"></i><i class="size-3.5 rounded-full bg-edge"></i><i class="size-3.5 rounded-full bg-edge"></i><span class="relative"><img class="size-7" src="images/icon.png" alt=""><i class="absolute -top-1 -right-1 size-2.5 rounded-full bg-buy motion-safe:animate-ping"></i><i class="absolute -top-1 -right-1 size-2.5 rounded-full bg-buy"></i></span><i class="h-2 w-10 rounded bg-edge"></i></div>
+            </div>
+          </div>
+          <div class="p-[clamp(24px,2.6vw,38px)] pt-2"><h3 class="text-[clamp(22px,2vw,30px)] leading-[1.15] font-[650] tracking-[-.02em]">It keeps working when you close it</h3><p class="mt-2.5 max-w-[36em] text-muted">UNLHUB stays in the system tray, collecting news and watching your price alerts.</p></div>
+        </li>
+        <li class="reveal js:motion-safe:translate-y-9 js:motion-safe:opacity-0 js:motion-safe:transition-[opacity,translate] js:motion-safe:duration-800 js:motion-safe:ease-snap js:motion-safe:[&.in]:translate-y-0 js:motion-safe:[&.in]:opacity-100 delay-100 flex flex-col overflow-hidden rounded-[22px] border border-edge bg-panel md:col-span-2">
+          <div class="relative grid h-60 place-items-center overflow-hidden" aria-hidden="true">
+            <div class="flex items-center gap-5 rounded-2xl border border-edge bg-ink px-6 py-5"><img class="size-12" src="images/icon.png" alt=""><span class="flex h-9 w-16 items-center rounded-full bg-lime p-1 motion-safe:animate-switch"><i class="size-7 translate-x-7 rounded-full bg-ink motion-safe:animate-knob"></i></span></div>
+          </div>
+          <div class="p-[clamp(24px,2.6vw,38px)] pt-2"><h3 class="text-[clamp(22px,2vw,30px)] leading-[1.15] font-[650] tracking-[-.02em]">It is ready when you sign in</h3><p class="mt-2.5 max-w-[36em] text-muted">The app can start with Windows. Turn that off from the tray menu any time.</p></div>
+        </li>
+        <li class="reveal js:motion-safe:translate-y-9 js:motion-safe:opacity-0 js:motion-safe:transition-[opacity,translate] js:motion-safe:duration-800 js:motion-safe:ease-snap js:motion-safe:[&.in]:translate-y-0 js:motion-safe:[&.in]:opacity-100  flex flex-col overflow-hidden rounded-[22px] border border-edge bg-panel md:col-span-2">
+          <div class="relative grid h-60 place-items-center overflow-hidden" aria-hidden="true">
+            <div class="grid w-[84%] grid-cols-4 gap-2">
+              <svg class="w-full rounded-md border border-edge bg-ink p-1.5 motion-safe:animate-split" style="animation-delay:0ms" viewBox="0 0 60 30"><polyline class="draw fill-none stroke-lime stroke-2 " pathLength="1" points="0,26 12,20 24,23 36,12 48,15 60,5"/></svg>
+              <svg class="w-full rounded-md border border-edge bg-ink p-1.5 motion-safe:animate-split" style="animation-delay:90ms" viewBox="0 0 60 30"><polyline class="draw fill-none stroke-sell stroke-2 " pathLength="1" points="0,8 12,14 24,10 36,20 48,17 60,25"/></svg>
+              <svg class="w-full rounded-md border border-edge bg-ink p-1.5 motion-safe:animate-split" style="animation-delay:180ms" viewBox="0 0 60 30"><polyline class="draw fill-none stroke-lime stroke-2 " pathLength="1" points="0,20 12,24 24,14 36,17 48,8 60,11"/></svg>
+              <svg class="w-full rounded-md border border-edge bg-ink p-1.5 motion-safe:animate-split" style="animation-delay:270ms" viewBox="0 0 60 30"><polyline class="draw fill-none stroke-lime stroke-2 " pathLength="1" points="0,24 12,14 24,18 36,8 48,12 60,4"/></svg>
+              <svg class="w-full rounded-md border border-edge bg-ink p-1.5 motion-safe:animate-split" style="animation-delay:360ms" viewBox="0 0 60 30"><polyline class="draw fill-none stroke-sell stroke-2 " pathLength="1" points="0,6 12,10 24,8 36,18 48,22 60,19"/></svg>
+              <svg class="w-full rounded-md border border-edge bg-ink p-1.5 motion-safe:animate-split" style="animation-delay:450ms" viewBox="0 0 60 30"><polyline class="draw fill-none stroke-lime stroke-2 " pathLength="1" points="0,18 12,12 24,20 36,16 48,24 60,14"/></svg>
+              <svg class="w-full rounded-md border border-edge bg-ink p-1.5 motion-safe:animate-split" style="animation-delay:540ms" viewBox="0 0 60 30"><polyline class="draw fill-none stroke-lime stroke-2 " pathLength="1" points="0,25 12,22 24,15 36,18 48,9 60,6"/></svg>
+              <svg class="w-full rounded-md border border-edge bg-ink p-1.5 motion-safe:animate-split" style="animation-delay:630ms" viewBox="0 0 60 30"><polyline class="draw fill-none stroke-sell stroke-2 " pathLength="1" points="0,10 12,6 24,16 36,12 48,21 60,24"/></svg>
+            </div>
+          </div>
+          <div class="p-[clamp(24px,2.6vw,38px)] pt-2"><h3 class="text-[clamp(22px,2vw,30px)] leading-[1.15] font-[650] tracking-[-.02em]">Up to eight charts at once</h3><p class="mt-2.5 max-w-[36em] text-muted">Split the workspace, draw on each chart and let autosave keep your layout.</p></div>
+        </li>
+        <li class="reveal js:motion-safe:translate-y-9 js:motion-safe:opacity-0 js:motion-safe:transition-[opacity,translate] js:motion-safe:duration-800 js:motion-safe:ease-snap js:motion-safe:[&.in]:translate-y-0 js:motion-safe:[&.in]:opacity-100 delay-100 flex flex-col overflow-hidden rounded-[22px] border border-edge bg-panel md:col-span-3">
+          <div class="relative grid h-60 place-items-center overflow-hidden" aria-hidden="true">
+            <div class="flex w-[88%] items-center justify-center"><div class=" w-32 rounded-lg border-2 border-muted/60 bg-ink p-2.5 sm:w-44"><svg class="w-full" viewBox="0 0 60 30"><polyline class="draw fill-none stroke-lime stroke-2 " pathLength="1" points="0,24 12,14 24,18 36,8 48,12 60,4"/></svg><div class="mt-2 h-1.5 w-2/3 rounded bg-edge"></div><div class="mt-1.5 h-1.5 w-1/2 rounded bg-edge"></div></div><div class="relative h-0.5 max-w-52 flex-1 bg-edge"><i class="absolute -top-[5px] left-0 size-3 rounded-full bg-lime motion-safe:animate-travel"></i></div><div class=" w-32 rounded-lg border-2 border-muted/60 bg-ink p-2.5 sm:w-44"><svg class="w-full" viewBox="0 0 60 30"><polyline class="draw fill-none stroke-lime stroke-2 " pathLength="1" points="0,24 12,14 24,18 36,8 48,12 60,4"/></svg><div class="mt-2 h-1.5 w-2/3 rounded bg-edge"></div><div class="mt-1.5 h-1.5 w-1/2 rounded bg-edge"></div></div></div>
+          </div>
+          <div class="p-[clamp(24px,2.6vw,38px)] pt-2"><h3 class="text-[clamp(22px,2vw,30px)] leading-[1.15] font-[650] tracking-[-.02em]">Your setup follows you</h3><p class="mt-2.5 max-w-[36em] text-muted">Watchlists, alerts and layouts sync between PCs. Creating a profile takes a name, not an email or password.</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="get px-[clamp(10px,2vw,28px)]" id="download">
+      <div class="reveal js:motion-safe:translate-y-9 js:motion-safe:opacity-0 js:motion-safe:transition-[opacity,translate] js:motion-safe:duration-800 js:motion-safe:ease-snap js:motion-safe:[&.in]:translate-y-0 js:motion-safe:[&.in]:opacity-100 flex flex-col items-center gap-8.5 relative isolate overflow-hidden rounded-[30px] bg-lime px-gutter py-[clamp(60px,8vw,120px)] text-center text-ink">
+        <div class="absolute inset-0 -z-10 flex items-end justify-between px-6" aria-hidden="true"><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:16%;animation-delay:0ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:31%;animation-delay:-230ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:18%;animation-delay:-460ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:13%;animation-delay:-690ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:33%;animation-delay:-920ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:39%;animation-delay:-1150ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:24%;animation-delay:-1380ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:27%;animation-delay:-1610ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:48%;animation-delay:-1840ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:45%;animation-delay:-2070ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:31%;animation-delay:-2300ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:44%;animation-delay:-2530ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:60%;animation-delay:-2760ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:50%;animation-delay:-2990ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:42%;animation-delay:-3220ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:61%;animation-delay:-3450ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:70%;animation-delay:-3680ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:55%;animation-delay:-3910ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:56%;animation-delay:-4140ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:77%;animation-delay:-4370ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:76%;animation-delay:-4600ms"></i><i class="w-[2.4%] origin-bottom rounded-t-md bg-ink/8 motion-safe:animate-grow" style="height:62%;animation-delay:-4830ms"></i></div>
+        <img class="motion-safe:animate-bob" src="images/icon.png" width="112" height="112" alt="UNLHUB app icon">
+        <h2 class="font-[750] font-stretch-[115%] tracking-[-.035em] leading-none text-balance text-[clamp(36px,5.4vw,76px)]">Be there for the next move.</h2>
+        <a class="btn-big relative isolate inline-flex items-center justify-center overflow-hidden whitespace-nowrap bg-ink font-bold text-lime transition-[translate,box-shadow,visibility] duration-350 ease-snap active:scale-[.97] before:absolute before:inset-0 before:-z-10 before:origin-left before:scale-x-(--p,0) before:bg-[#39442b] after:absolute after:inset-0 after:-z-10 after:-translate-x-[110%] after:bg-linear-105 after:from-transparent after:from-35% after:via-lime/30 after:to-transparent after:to-65% motion-safe:hover:after:translate-x-[110%] motion-safe:hover:after:transition-[translate] motion-safe:hover:after:duration-800 gap-3.5 rounded-2xl px-5 py-5.5 text-[21px] hover:shadow-[0_14px_50px_rgb(212_242_116/.32)] max-md:w-full md:px-8.5 focus-visible:outline-ink" data-download data-magnetic href="https://github.com/Raza9798/UNL-Trading-Pro/releases/latest/download/UNLHUB-Setup.exe" download>
+          <svg class="w-6.5 fill-none stroke-current stroke-[2.6] [stroke-linecap:round] [stroke-linejoin:round]" viewBox="0 0 24 24" aria-hidden="true"><path class="motion-safe:animate-drop" d="M12 3v12m-5-5 5 5 5-5"/><path d="M4 20h16"/></svg>
+          <span data-label>Download for Windows</span>
+        </a>
+        <ol class="mt-6.5 grid w-full max-w-[1040px] list-inside list-decimal gap-x-9 gap-y-5.5 text-left text-[17px] md:grid-cols-3 [&>li]:border-t-2 [&>li]:border-ink [&>li]:pt-4 [&>li]:marker:font-bold">
+          <li><b>Download</b> the 128 MB setup file.</li>
+          <li><b>Open it.</b> If Windows shows a SmartScreen notice, choose More info, then Run anyway.</li>
+          <li><b>Pick a folder</b> and UNLHUB opens when setup finishes.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="flex flex-col justify-between gap-x-7.5 gap-y-3 px-gutter pt-10 pb-28 text-[15px] text-muted md:flex-row">
+    <span class="font-[750] text-paper font-stretch-[115%]">UNLHUB</span>
+    <a class="hover:text-paper md:order-last" href="changelog.html">Changelog</a>
+    <p>Market data may be delayed. Nothing in the app is financial advice. Screenshots taken 30 December 2026.</p>
+  </footer>
+
+  <a class="dock isolate inline-flex items-center justify-center overflow-hidden whitespace-nowrap bg-lime font-bold text-ink transition-[translate,box-shadow,visibility] duration-350 ease-snap active:scale-[.97] before:absolute before:inset-0 before:-z-10 before:origin-left before:scale-x-(--p,0) before:bg-white after:absolute after:inset-0 after:-z-10 after:-translate-x-[110%] after:bg-linear-105 after:from-transparent after:from-35% after:via-white/75 after:to-transparent after:to-65% motion-safe:hover:after:translate-x-[110%] motion-safe:hover:after:transition-[translate] motion-safe:hover:after:duration-800 fixed right-6 bottom-6 z-15 rounded-xl px-6 py-4 shadow-[0_14px_40px_rgb(0_0_0/.5)] invisible translate-y-30 [&.on]:visible [&.on]:translate-y-0 max-md:inset-x-4 max-md:bottom-4" data-download href="https://github.com/Raza9798/UNL-Trading-Pro/releases/latest/download/UNLHUB-Setup.exe" download tabindex="-1" aria-hidden="true">Download for Windows</a>
+  <div class="status invisible fixed top-21 left-1/2 z-30 w-max max-w-[calc(100vw-32px)] -translate-x-1/2 -translate-y-45 rounded-xl bg-paper px-5.5 py-3.5 text-ink shadow-[0_20px_60px_rgb(0_0_0/.5)] motion-safe:transition-[translate,visibility] motion-safe:duration-500 motion-safe:ease-snap [&.on]:visible [&.on]:translate-y-0" role="status" aria-live="polite"></div>
+
+  <dialog id="viewer" class="m-auto max-h-[96vh] w-[min(1500px,96vw)] max-w-none overflow-auto rounded-xl border border-edge bg-panel backdrop:bg-black/88" aria-label="Screenshot"><button type="button" class="top-3 right-3 cursor-pointer rounded-lg bg-lime px-4 py-2 text-base font-bold text-ink max-md:sticky max-md:left-3 max-md:m-3 max-md:block md:absolute" aria-label="Close screenshot">Close</button><img class="w-full max-md:w-[900px] max-md:max-w-none" alt=""></dialog>
+  <script src="script.js"></script>
+</body>
+</html>

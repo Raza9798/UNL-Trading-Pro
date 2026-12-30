@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" class="scroll-pt-20 bg-ink motion-safe:scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Changelog: UNLHUB for Windows</title>
+  <meta name="description" content="What is new in each version of UNLHUB for Windows.">
+  <meta name="theme-color" content="#111514">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="UNLHUB changelog">
+  <meta property="og:description" content="What is new in each version of UNLHUB for Windows.">
+  <meta property="og:image" content="https://raza9798.github.io/UNL-Trading-Pro/images/chart.webp">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="flex min-h-screen flex-col overflow-x-clip bg-ink font-sans text-lg/[1.55] text-paper antialiased">
+  <a class="fixed -top-20 left-4 z-50 bg-lime px-4 py-2.5 text-ink focus:top-4" href="#main">Skip to content</a>
+
+  <header class="fixed inset-x-0 top-0 z-20 flex items-center gap-8 bg-ink/88 px-gutter py-3 backdrop-blur-md">
+    <a class="flex items-center gap-2.5 font-[750] font-stretch-[115%]" href="index.html" aria-label="UNLHUB home"><img src="images/favicon.svg" alt="" width="34" height="34"><span>UNLHUB</span></a>
+    <nav aria-label="Main" class="ml-auto hidden gap-7 text-base text-muted md:flex [&>a]:transition-colors [&>a]:hover:text-paper">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#desktop">On your desktop</a>
+      <a href="index.html#download">Install</a>
+      <a class="text-paper" href="changelog.html" aria-current="page">Changelog</a>
+    </nav>
+    <a class="inline-flex items-center justify-center whitespace-nowrap rounded-xl bg-lime px-4.5 py-2 text-base font-bold text-ink transition-colors hover:bg-white max-md:ml-auto" href="index.html#download">Download</a>
+  </header>
+
+  <main id="main" class="flex-1 px-gutter pt-[clamp(120px,17vh,190px)] pb-22">
+    <h1 class="font-[750] font-stretch-[115%] tracking-[-.035em] leading-none text-balance text-[clamp(42px,7.6vw,122px)]">Changelog</h1>
+    <p class="mt-6.5 max-w-[35em] text-[clamp(18px,1.6vw,23px)] text-[#d3dad0]">What is new in each version of UNLHUB for Windows.</p>
+
+    <!-- Newest first. For a new version, copy one <article>, then change its id, number, date and list. -->
+    <div class="mt-[clamp(56px,8vh,96px)]">
+      <article id="v1.0.1" class="grid gap-x-12 gap-y-7 border-t border-edge py-12 md:grid-cols-[240px_1fr]">
+        <div>
+          <h2 class="text-[34px] leading-none font-[750] font-stretch-[115%] tracking-[-.02em]"><a class="hover:text-lime" href="#v1.0.1">1.0.1</a></h2>
+          <time class="mt-3 block text-base text-muted" datetime="2026-12-30">30 December 2026</time>
+        </div>
+        <div class="max-w-[720px]">
+          <p>UNLHUB now keeps itself up to date.</p>
+          <ul class="mt-6 grid list-disc gap-3 pl-5 text-[#d3dad0] marker:text-lime [&_b]:text-paper">
+            <li><b>Automatic updates:</b> the app checks for a new version, then downloads and installs it for you.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="v1.0.0" class="grid gap-x-12 gap-y-7 border-t border-edge py-12 md:grid-cols-[240px_1fr]">
+        <div>
+          <h2 class="text-[34px] leading-none font-[750] font-stretch-[115%] tracking-[-.02em]"><a class="hover:text-lime" href="#v1.0.0">1.0.0</a></h2>
+          <time class="mt-3 block text-base text-muted" datetime="2026-12-30">30 December 2026</time>
+        </div>
+        <div class="max-w-[720px]">
+          <p>The first release of UNLHUB for Windows 10 and 11.</p>
+          <ul class="mt-6 grid list-disc gap-3 pl-5 text-[#d3dad0] marker:text-lime [&_b]:text-paper">
+            <li><b>News:</b> Sri Lankan and world publishers, as one stream or side by side.</li>
+            <li><b>Charts:</b> up to eight at once, with drawing tools, autosave and a Smart Money Concepts indicator.</li>
+            <li><b>Order book:</b> live crypto bids, asks, spread and trade flow.</li>
+            <li><b>Stock screener:</b> 37 markets, filtered by sector, market cap, signal, rating or price.</li>
+            <li><b>Gold rates:</b> buy and sell prices per pawn in rupees, with the last 30 days.</li>
+            <li><b>Economic calendar:</b> forecast, previous and actual figures.</li>
+            <li><b>Dividends:</b> amounts, yields, ex-dates and pay dates across global exchanges.</li>
+            <li><b>Price alerts:</b> still watched from the system tray after you close the window.</li>
+            <li><b>Profile sync:</b> watchlists, alerts and layouts shared between your PCs.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="flex flex-col justify-between gap-x-7.5 gap-y-3 border-t border-edge px-gutter py-10 text-[15px] text-muted md:flex-row">
+    <a class="font-[750] text-paper font-stretch-[115%]" href="index.html">UNLHUB</a>
+    <p>Market data may be delayed. Nothing in the app is financial advice.</p>
+  </footer>
+</body>
+</html>
